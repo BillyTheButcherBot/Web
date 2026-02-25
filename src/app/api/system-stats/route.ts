@@ -12,12 +12,13 @@ export async function GET() {
     let totalIdle = 0;
     let totalTick = 0;
     for (const cpu of cpus) {
-      for (const type in cpu.times) {
-        totalTick += cpu.times[type];
+      const times = cpu.times as Record<string, number>;
+      for (const type of Object.keys(times)) {
+        totalTick += times[type];
       }
-      totalIdle += cpu.times.idle;
+      totalIdle += times.idle || 0;
     }
-    const cpuPercent = Math.round((1 - totalIdle / totalTick) * 100);
+    const cpuPercent = totalTick > 0 ? Math.round((1 - totalIdle / totalTick) * 100) : 0;
 
     // Mock disk info (macOS)
     const diskTotal = 460 * 1024 * 1024 * 1024;
