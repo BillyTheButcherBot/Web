@@ -40,11 +40,11 @@ export default function Home() {
 
       {/* Placeholder for future content */}
       <div className="col-span-12 xl:col-span-6">
-        <div className="rounded-sm border border-stroke bg-white p-6 shadow-default dark:border-strokedark dark:bg-boxdark">
+        <div className="rounded-sm border border-stroke bg-gray-100 p-6 shadow-default dark:border-strokedark dark:bg-gray-800">
           <h3 className="text-lg font-semibold text-black dark:text-white mb-4">
             Coming Soon
           </h3>
-          <p className="text-gray-500">
+          <p className="text-gray-500 dark:text-gray-400">
             Weitere Features werden in Kürze hinzugefügt...
           </p>
         </div>
