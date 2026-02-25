@@ -1,41 +1,53 @@
 import type { Metadata } from "next";
-import { EcommerceMetrics } from "@/components/ecommerce/EcommerceMetrics";
-import React from "react";
-import MonthlyTarget from "@/components/ecommerce/MonthlyTarget";
-import MonthlySalesChart from "@/components/ecommerce/MonthlySalesChart";
-import StatisticsChart from "@/components/ecommerce/StatisticsChart";
-import RecentOrders from "@/components/ecommerce/RecentOrders";
-import DemographicCard from "@/components/ecommerce/DemographicCard";
+import CryptoSection from "@/components/dashboard/CryptoSection";
+import TasksSection from "@/components/dashboard/TasksSection";
+import SystemMetricsSection from "@/components/dashboard/SystemMetricsSection";
+import QuickActionsSection from "@/components/dashboard/QuickActionsSection";
+import UpdatesSecuritySection from "@/components/dashboard/UpdatesSecuritySection";
 
 export const metadata: Metadata = {
-  title:
-    "Next.js E-commerce Dashboard | TailAdmin - Next.js Dashboard Template",
-  description: "This is Next.js Home for TailAdmin Dashboard Template",
+  title: "Billy Dashboard",
+  description: "Personal Dashboard für Marlon & Billy",
 };
 
-export default function Ecommerce() {
+export default function Home() {
   return (
     <div className="grid grid-cols-12 gap-4 md:gap-6">
-      <div className="col-span-12 space-y-6 xl:col-span-7">
-        <EcommerceMetrics />
-
-        <MonthlySalesChart />
-      </div>
-
-      <div className="col-span-12 xl:col-span-5">
-        <MonthlyTarget />
-      </div>
-
+      {/* Quick Actions - Full Width */}
       <div className="col-span-12">
-        <StatisticsChart />
+        <QuickActionsSection />
       </div>
 
-      <div className="col-span-12 xl:col-span-5">
-        <DemographicCard />
+      {/* System Metrics */}
+      <div className="col-span-12 md:col-span-6 xl:col-span-4">
+        <SystemMetricsSection />
       </div>
 
-      <div className="col-span-12 xl:col-span-7">
-        <RecentOrders />
+      {/* Tasks */}
+      <div className="col-span-12 md:col-span-6 xl:col-span-4">
+        <TasksSection />
+      </div>
+
+      {/* Updates & Security */}
+      <div className="col-span-12 md:col-span-6 xl:col-span-4">
+        <UpdatesSecuritySection />
+      </div>
+
+      {/* Crypto Section - Full Width */}
+      <div className="col-span-12 xl:col-span-6">
+        <CryptoSection />
+      </div>
+
+      {/* Placeholder for future content */}
+      <div className="col-span-12 xl:col-span-6">
+        <div className="rounded-sm border border-stroke bg-white p-6 shadow-default dark:border-strokedark dark:bg-boxdark">
+          <h3 className="text-lg font-semibold text-black dark:text-white mb-4">
+            Coming Soon
+          </h3>
+          <p className="text-gray-500">
+            Weitere Features werden in Kürze hinzugefügt...
+          </p>
+        </div>
       </div>
     </div>
   );
