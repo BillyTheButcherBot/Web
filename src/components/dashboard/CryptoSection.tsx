@@ -54,7 +54,7 @@ export default function CryptoSection() {
 
   if (loading) {
     return (
-      <div className="rounded-sm border border-stroke bg-white p-6 shadow-default dark:border-strokedark dark:bg-boxdark">
+      <div className="rounded-sm border border-stroke bg-white p-6 shadow-default dark:border-gray-700 dark:bg-gray-800">
         <div className="animate-pulse space-y-4">
           <div className="h-4 bg-gray-200 rounded w-1/4"></div>
           <div className="h-20 bg-gray-200 rounded"></div>
@@ -64,7 +64,7 @@ export default function CryptoSection() {
   }
 
   return (
-    <div className="rounded-sm border border-stroke bg-white p-6 shadow-default dark:border-strokedark dark:bg-boxdark">
+    <div className="rounded-sm border border-stroke bg-white p-6 shadow-default dark:border-gray-700 dark:bg-gray-800">
       <div className="mb-4 flex items-center justify-between">
         <h3 className="text-lg font-semibold text-black dark:text-white flex items-center gap-2">
           <FaBitcoin className="text-orange-500" />

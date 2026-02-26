@@ -42,7 +42,7 @@ export default function QuickActionsSection() {
   };
 
   return (
-    <div className="rounded-sm border border-stroke bg-white p-6 shadow-default dark:border-strokedark dark:bg-boxdark">
+    <div className="rounded-sm border border-stroke bg-white p-6 shadow-default dark:border-gray-700 dark:bg-gray-800">
       <div className="mb-4">
         <h3 className="text-lg font-semibold text-black dark:text-white">
           Quick Actions
